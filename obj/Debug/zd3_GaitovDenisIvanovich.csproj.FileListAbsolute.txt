@@ -1,0 +1,15 @@
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\bin\Debug\zd3_GaitovDenisIvanovich.exe.config
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\bin\Debug\zd3_GaitovDenisIvanovich.exe
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\bin\Debug\zd3_GaitovDenisIvanovich.pdb
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\obj\Debug\zd3_GaitovDenisIvanovich.csproj.AssemblyReference.cache
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\obj\Debug\MainWindow.g.cs
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\obj\Debug\App.g.cs
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\obj\Debug\zd3_GaitovDenisIvanovich_MarkupCompile.cache
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\obj\Debug\zd3_GaitovDenisIvanovich_MarkupCompile.lref
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\obj\Debug\MainWindow.baml
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\obj\Debug\zd3_GaitovDenisIvanovich.g.resources
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\obj\Debug\zd3_GaitovDenisIvanovich.Properties.Resources.resources
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\obj\Debug\zd3_GaitovDenisIvanovich.csproj.GenerateResource.cache
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\obj\Debug\zd3_GaitovDenisIvanovich.csproj.CoreCompileInputs.cache
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\obj\Debug\zd3_GaitovDenisIvanovich.exe
+C:\Users\305-1\source\repos\zd3_GaitovDenisIvanovich\obj\Debug\zd3_GaitovDenisIvanovich.pdb
